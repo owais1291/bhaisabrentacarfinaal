@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://bhaisabrentacar.com/home</loc>
+    <lastmod>2025-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhaisabrentacar.com/home"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://bhaisabrentacar.com/home"/>
+    <image:image>
+      <image:loc>https://bhaisabrentacar.com/assets/images/logo/logo_01_1x.png</image:loc>
+      <image:title>Bhai Sab Rent a Car Logo</image:title>
+      <image:caption>Premium Car Rental Services in Lahore, Pakistan</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bhaisabrentacar.com/about</loc>
+    <lastmod>2025-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhaisabrentacar.com/about"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://bhaisabrentacar.com/about"/>
+    <image:image>
+      <image:loc>https://bhaisabrentacar.com/assets/images/logo/logo_01_1x.png</image:loc>
+      <image:title>About Bhai Sab Rent a Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bhaisabrentacar.com/gallery</loc>
+    <lastmod>2025-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhaisabrentacar.com/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://bhaisabrentacar.com/gallery"/>
+    <image:image>
+      <image:loc>https://bhaisabrentacar.com/assets/images/logo/logo_01_1x.png</image:loc>
+      <image:title>Car Rental Gallery - Bhai Sab Rent a Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bhaisabrentacar.com/contact-us</loc>
+    <lastmod>2025-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhaisabrentacar.com/contact-us"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://bhaisabrentacar.com/contact-us"/>
+    <image:image>
+      <image:loc>https://bhaisabrentacar.com/assets/images/logo/logo_01_1x.png</image:loc>
+      <image:title>Contact Bhai Sab Rent a Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bhaisabrentacar.com/faq</loc>
+    <lastmod>2025-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhaisabrentacar.com/faq"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://bhaisabrentacar.com/faq"/>
+    <image:image>
+      <image:loc>https://bhaisabrentacar.com/assets/images/logo/logo_01_1x.png</image:loc>
+      <image:title>FAQ - Bhai Sab Rent a Car</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bhaisabrentacar.com/blog</loc>
+    <lastmod>2025-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bhaisabrentacar.com/blog"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://bhaisabrentacar.com/blog"/>
+    <image:image>
+      <image:loc>https://bhaisabrentacar.com/assets/images/logo/logo_01_1x.png</image:loc>
+      <image:title>Blog - Bhai Sab Rent a Car</image:title>
+    </image:image>
+  </url>
+</urlset>
